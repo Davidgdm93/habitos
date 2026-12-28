@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data:;connect-src 'self';base-uri 'none';form-action 'none'">
+<title>Hábitos</title>
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#0a4fae"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hábitos"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<div id="sb" aria-hidden="true"></div><main>
+<section id="hoy">
+ <div class="sky dia" id="sky"><div class="wrap">
+  <div class="top"><div><h1 id="hT">Hoy</h1><p id="hS"></p></div><button class="ico" data-a="settings" aria-label="Ajustes"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></div>
+  <div class="arc"><svg viewBox="0 0 300 160" aria-hidden="true"><path d="M20 150A130 130 0 0 1 280 150"/><path class="fillp" id="arcF" pathLength="1" d="M20 150A130 130 0 0 1 280 150"/><g class="sun" id="sun"><circle cx="20" cy="150" r="15"/></g></svg><div><b class="num" id="hN">0</b><span id="hD"></span></div></div>
+  <p class="next" id="hX"></p>
+ </div></div>
+ <div class="lift"><div class="wrap"><div class="week" id="week"></div><div id="inst"></div><div id="moms"></div><p class="sub" id="sync" hidden>Sin conexión con la nube. Lo que taches se guarda en este dispositivo y se sincroniza al volver.</p></div></div>
+</section>
+<section id="sueno" hidden></section>
+<section id="lectura" hidden></section>
+<section id="progreso" hidden></section>
+</main>
+<nav class="tabs" aria-label="Secciones"><div>
+<a href="#hoy"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.3 2.8 2.8L16 9.6"/></svg>Hoy</a>
+<a href="#sueno"><svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>Sueño</a>
+<a href="#lectura"><svg viewBox="0 0 24 24"><path d="M12 6.500C10 5 7 4.500 3.500 4.500v14c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2v-14C17 4.500 14 5 12 6.500Zm0 0v14"/></svg>Lectura</a>
+<a href="#progreso"><svg viewBox="0 0 24 24"><path d="M5 20v-7M12 20V4M19 20V9"/></svg>Progreso</a>
+</div></nav>
+<dialog id="dlg" aria-labelledby="dT"><div class="sh c-dia" id="sh"></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="app.js"></script></body></html>
