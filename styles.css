@@ -143,7 +143,7 @@ dialog::backdrop{background:#0007}
 .sh{padding:8px 20px calc(24px + env(safe-area-inset-bottom))}
 .sh header{display:flex;justify-content:space-between;align-items:center;min-height:56px;gap:10px;position:sticky;top:0;background:var(--sheet);z-index:1}.sh header h2{font-size:22px;letter-spacing:-.01em}
 .sh label:not(.sw){display:block;font-size:15px;color:var(--sub);margin:12px 0 5px}
-.sh input[type=text],.sh input[type=number],.sh textarea{width:100%;border:0;border-radius:12px;min-height:48px;padding:11px 14px;color:var(--ink);font-size:17px}
+.sh input[type=text],.sh input[type=password],.sh input[type=number],.sh textarea{width:100%;border:0;border-radius:12px;min-height:48px;padding:11px 14px;color:var(--ink);font-size:17px}
 .sh textarea{min-height:84px;resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .mm{text-align:center;font-size:54px;font-weight:700;letter-spacing:-.03em;margin:6px 0}.mm small{font-size:20px;font-weight:500;color:var(--sub);letter-spacing:0}
 input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;background:none;margin:0 0 8px}
