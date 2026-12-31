@@ -53,7 +53,7 @@ button:disabled{cursor:default}
 .chips2{grid-column:1/-1;display:flex;gap:10px;padding:12px 0 4px}.chips2 .tl{background:color-mix(in oklab,var(--c) 16%,transparent);border-radius:50%}.chips2 .op{opacity:.45}
 .mb{padding-bottom:16px}.mb .seg,.mb .plan,.mb input[type=time]{background:light-dark(#fff,#ffffff1a)}.mb .seg [aria-pressed=true]{background:var(--c);color:var(--on)}.mb .btn.soft{background:light-dark(#fff,#ffffff1a);color:var(--c)}
 .mb .ck i{border-color:color-mix(in oklab,var(--c) 55%,transparent)}.mb .sub,.mb small,.mb .min,.mb .plan span{color:light-dark(#55555b,#b4b4bb)!important}.mb .dots i:not(.y){background:color-mix(in oklab,var(--c) 28%,transparent)}
-.slp{padding:4px 0 10px}.slp .hr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}.slp label{margin:0;font-size:14px;font-weight:400;color:light-dark(#55555b,#b4b4bb)}.slp input[type=time]{display:block;width:100%;height:52px;font-size:20px;margin-top:4px}
+.slp{padding:4px 0 10px}.slp .hr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}.slp label{margin:0;font-size:14px;font-weight:400;color:light-dark(#55555b,#b4b4bb)}.slp input[type=time]{display:inline-flex;align-items:center;justify-content:center;width:100%;height:52px;font-size:20px;margin-top:4px}
 .mb>.btn{margin:4px 0 8px}
 .pill{flex:none;min-height:44px;padding:0 4px;color:var(--c);font-weight:600;font-size:15px}
 .tl{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:var(--c);background:color-mix(in oklab,var(--c) 13%,transparent);transition:background .25s,color .25s}.tl svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -92,6 +92,7 @@ h3{font-size:15px;font-weight:600;color:var(--sub);margin:16px 0 2px}
 .wk{display:flex;align-items:center;justify-content:space-between;min-height:56px;gap:12px}
 input[type=time]{appearance:none;-webkit-appearance:none;background:var(--fill);border:0;border-radius:10px;height:44px;padding:0 12px;min-width:92px;text-align:center;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
 dialog input,dialog textarea,dialog input[type=time]{background:var(--sfill)}
+input::-webkit-date-and-time-value{margin:0;text-align:center}
 input[type=time].dflt{color:var(--sub);font-weight:400}
 /* página */
 .nav{display:flex;align-items:center;justify-content:space-between;margin:4px -10px 6px}.nav b{font-weight:600}
@@ -138,9 +139,7 @@ input[type=time].dflt{color:var(--sub);font-weight:400}
 .app{--bar:light-dark(#f7f7f9,#101012);--under:var(--bar);height:auto;min-height:max(100vh,calc(100% + env(safe-area-inset-top)))}.app:has(dialog[open]){--under:var(--sheet)}
 /* y si aun así deja una franja, tiene el color de la barra */
 .app,.app body{background:var(--under)}.app body{min-height:max(100vh,calc(100% + env(safe-area-inset-top)))}.app main{background:var(--bg);min-height:max(100vh,calc(100% + env(safe-area-inset-top)))}
-.app .tabs{background:var(--bar);backdrop-filter:none;-webkit-backdrop-filter:none}
-.short main{padding-bottom:84px}.short .tabs{padding-bottom:0}.short .tabs a{padding:11px 0 0}
-.short .sh{padding-bottom:4px}.short .toast{bottom:72px}
+.app .tabs{padding-bottom:max(0px,calc(env(safe-area-inset-bottom) - 8px));background:var(--bar);backdrop-filter:none;-webkit-backdrop-filter:none}
 /* hojas */
 dialog{border:0;padding:0;color:var(--ink);background:var(--sheet);width:100%;max-width:600px;margin:auto auto 0;border-radius:24px 24px 0 0;max-height:88dvh;overflow:auto;overscroll-behavior:contain}
 dialog[open]{animation:up .32s var(--ease)}@keyframes up{from{transform:translateY(60%)}}
