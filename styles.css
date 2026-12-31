@@ -28,7 +28,7 @@ main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 #sb{position:fixed;inset:0 0 auto;height:env(safe-area-inset-top);z-index:6;transition:background .4s}
 .sky .seg{background:#ffffff2b;margin:14px 0 6px}.sky .seg button{color:#ffffffd9}.sky .seg [aria-pressed=true]{background:#fff;color:#16181d}
 .sky .nav button{color:#fff}.sky .big{margin:2px 0 6px}.sky .sub{color:#ffffffe0}.sky .now{margin:16px 0 4px}.sky .now .bar{background:#ffffff40}.sky .now .bar i{background:#fff}
-.sky.hoyh{background:linear-gradient(#101216,#23272f);padding-bottom:42px}
+.sky.hoyh{background:linear-gradient(#101216 env(safe-area-inset-top),#23272f);padding-bottom:42px}
 .hoyh .cnt{font-size:17px;font-weight:600;display:flex;align-items:center;gap:2px;margin:3px -10px 0 0}.hoyh .cnt b{font-size:22px}.hoyh .cnt b.up{animation:up2 .45s var(--ease)}
 .pips{display:flex;gap:4px;margin-top:14px}.pips i{flex:1;height:6px;border-radius:3px;background:#ffffff2e;transition:background .3s}.pips .y{background:var(--c)}.pips .c-man{--c:#5fd48b}.pips .c-dia{--c:#ff9f43}.pips .c-noc{--c:#8fd3ff}.pips .c-man+.c-dia,.pips .c-dia+.c-noc{margin-left:6px}
 .lift{position:relative;background:var(--bg);border-radius:26px 26px 0 0;margin-top:-26px;padding-top:14px}
@@ -132,6 +132,13 @@ input[type=time].dflt{color:var(--sub);font-weight:400}
 .tabs div{display:grid;grid-template-columns:repeat(4,1fr);max-width:600px;margin:auto}
 .tabs a{display:grid;justify-items:center;gap:2px;padding:8px 0 7px;font-size:13px;color:var(--sub);text-decoration:none;font-weight:500}
 .tabs a[aria-current]{color:var(--ac)}
+/* instalada en iPhone: el desenfoque de iOS bajo la barra de estado llega más abajo que el margen seguro */
+.app .sky{padding-top:calc(34px + env(safe-area-inset-top))}
+/* iOS deja sin usar una franja bajo la página (WebKit 313800): la barra se une a ella */
+.short{--bar:light-dark(#f7f7f9,#101012);--under:var(--bar)}.short:has(dialog[open]){--under:var(--sheet)}
+.short,.short body{background:var(--under)}.short main{background:var(--bg);min-height:100vh;padding-bottom:84px}
+.short .tabs{background:var(--bar);backdrop-filter:none;-webkit-backdrop-filter:none;padding-bottom:0}.short .tabs a{padding:11px 0 0}
+.short .sh{padding-bottom:4px}.short .toast{bottom:72px}
 /* hojas */
 dialog{border:0;padding:0;color:var(--ink);background:var(--sheet);width:100%;max-width:600px;margin:auto auto 0;border-radius:24px 24px 0 0;max-height:88dvh;overflow:auto;overscroll-behavior:contain}
 dialog[open]{animation:up .32s var(--ease)}@keyframes up{from{transform:translateY(60%)}}
