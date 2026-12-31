@@ -106,7 +106,7 @@ input[type=time].dflt{color:var(--sub);font-weight:400}
 .mx>:not(i){min-height:40px;display:grid;align-items:center}.mx .hd{min-height:26px;font-size:13px;color:var(--sub);justify-items:center}
 .mx .nm{font-size:15px;line-height:1.2;padding-right:6px}.mx .q{justify-items:end;font-size:14px;color:var(--sub)}
 .mx i{width:16px;height:16px;border-radius:50%;justify-self:center;border:2px solid var(--line)}
-.mx .y{background:var(--c);border-color:var(--c)}.mx .n{border-color:var(--ring)}.mx .o{border:0;width:5px;height:5px;background:var(--line)}
+.mx .wb{grid-column:span 7;display:flex;align-items:center;gap:4px;padding:0 5px}.wb b{flex:1;height:12px;border-radius:6px;background:var(--line)}.wb .y{background:var(--c)}.wb .n{background:none;border:2px solid var(--ring)}.mx i.y{background:var(--c);border-color:var(--c)}.mx .n{border-color:var(--ring)}.mx .o{border:0;width:5px;height:5px;background:var(--line)}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;row-gap:6px}.cal span{font-size:13px;color:var(--sub)}
 .cal button{min-width:44px;min-height:44px;display:grid;place-items:center}
 @media(max-width:360px){.cal button{min-width:38px}}
