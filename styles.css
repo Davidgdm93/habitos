@@ -44,7 +44,8 @@ button:disabled{cursor:default}
 /* momentos */
 :root{--tint:12%}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--tint:25%}}:root[data-theme=dark]{--tint:25%}
 .mom{--c:var(--ac);background:color-mix(in oklab,var(--c) var(--tint),var(--bg));border-radius:22px;padding:0 16px;margin-top:12px}
-.c-man{--c:var(--am)}.c-dia{--c:var(--dia)}.c-noc{--c:var(--noche)}
+.c-man{--c:var(--am)}.c-dia{--c:var(--dia)}.c-noc{--c:var(--noche)}.c-sup{--c:light-dark(#66666c,#b4b4bc)}
+.c-sup .steps .seg{flex:1;margin:0 0 0 auto;max-width:190px}.sup .row{min-height:56px}
 .mh{display:grid;grid-template-columns:1fr auto 14px;align-items:center;width:100%;min-height:64px;gap:0 12px;padding:12px 0}
 .mh h2{font-size:22px;letter-spacing:-.015em;color:var(--c)}.mh>.tl,.mh .chips2 .y{background:var(--c);color:var(--on)}
 .mh .num{color:var(--c);font-size:16px;font-weight:600}
